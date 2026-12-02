@@ -13,7 +13,7 @@
 ![Benchmarks](https://img.shields.io/badge/benchmark.c-66-7c3aed?style=flat-square)
 ![Helpers](https://img.shields.io/badge/helper_headers-9-475569?style=flat-square)
 
-[仓库概览](#overview) · [库与测试函数](#benchmarks) · [配置说明](#configuration) · [使用方法](#usage) · [计时与校验](#results)
+[仓库概览](#overview) · [库与测试函数](#benchmarks) · [配置说明](#configuration) · [使用方法](#usage)
 
 </div>
 
